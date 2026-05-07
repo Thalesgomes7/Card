@@ -1,0 +1,116 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ body {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     background: linear-gradient(124deg, rgba(105, 117, 221, 1) 23%, rgba(116, 84, 174, 1) 100%);
+     height: 100vh;
+     font-family: 'Segoe UI';
+ }
+
+ main {
+     display: flex;
+     gap: 30px;
+     flex-direction: column;
+     align-items: center;
+     background-color: white;
+     max-width: 400px;
+     padding: 40px;
+     border-radius: 20px;
+     box-shadow: 0px 0px 20px 7px rgb(85, 84, 84);
+     /*box-shadow;
+    1-offset-x -> deslocamento eixo x(horinzontal)
+    2-offset-y -> deslocamento eixo Y(vertical)
+    3-blur -> desfoque da sombra
+    4-spread -> expansão da sombra
+    5-color -> cor da sombra
+    */
+
+ }
+
+ header {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     gap: 20px;
+ }
+
+ article {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     gap: 15px;
+ }
+
+
+
+ .perfil {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     border-radius: 50%;
+     background: linear-gradient(124deg, rgba(102, 126, 234, 1) 100%, rgba(0, 0, 0, 1) 0%);
+     width: 120px;
+     height: 120px;
+     outline: 1px solid rgb(255, 255, 255);
+     outline-offset: -5px;
+ }
+
+ h1 {
+     font-weight: 500;
+     font: size 35px;
+     ;
+     color: white;
+ }
+
+ h3 {
+     color: #667EEA;
+     font-weight: 600;
+ }
+
+ h4 {
+     font-size: 27px;
+     font-weight: 500;
+ }
+
+ p {
+     text-align: center;
+     line-height: 1.7;
+     color: rgb(94, 88, 88);
+ }
+
+ ul {
+     display: flex;
+     gap: 19px;
+ }
+
+ ul li {
+     list-style: none;
+     background-color: #f7fafc;
+     outline: 2px solid #e2e8f0;
+     border-radius: 20px;
+     padding: 5px 8px;
+     color: #667EEA;
+
+ }
+
+ button {
+     font-weight: 600;
+     cursor: pointer;
+     border-radius: 20px;
+     padding: 8px 25px;
+     color: white;
+     border: none;
+     box-shadow: 0px 0px 10px 5px #6876e055;
+     background: linear-gradient(124deg, rgba(102, 126, 234, 1) 20%, rgba(115, 84, 175, 1) 82%);
+     transition: background 3s ease;
+ }
+
+ button:hover {
+     background-color: black;
+ }
